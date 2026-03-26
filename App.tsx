@@ -1,11 +1,3 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
-
-// import { NewAppScreen } from '@react-native/new-app-screen'; // Default template of react native
 import {
   StatusBar,
   StyleSheet,
@@ -34,10 +26,6 @@ function AppContent() {
 
   return (
     <View style={[styles.container, { paddingTop: safeAreaInsets.top }]}>
-      {/* <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      /> */}
       <Text style={styles.title}>Hello Ali!</Text>
     </View>
   );
